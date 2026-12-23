@@ -46,6 +46,13 @@ boot() {
 			bank=0
 			failflag=flag_try_sys1_failed
 			;;
+		ubi.mtd=rootfs_1)
+			bank=1
+			failflag=flag_try_sys2_failed
+			;;
+		*)
+			return 0
+			;;
 		esac
 
 		# Only ever clear the booted bank's counter - both counters high
